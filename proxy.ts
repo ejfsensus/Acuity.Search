@@ -74,6 +74,12 @@ export async function proxy(request: NextRequest) {
   response.headers.set('x-host', host)
   response.headers.set('x-protocol', protocol)
   response.headers.set('x-base-url', baseUrl)
+  if (
+    request.nextUrl.pathname.startsWith('/auth/') ||
+    request.nextUrl.pathname === '/login'
+  ) {
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow')
+  }
   if (isEmbedPath) {
     response.headers.set('Content-Security-Policy', embedFrameAncestors())
     response.headers.delete('X-Frame-Options')

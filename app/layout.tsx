@@ -28,7 +28,7 @@ const title = 'Acuity.Search'
 const description = 'Open enquiry. Wider sources. Traceable answers.'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://acuity.institute'),
+  metadataBase: new URL('https://search.acuity.institute'),
   title,
   description,
   alternates: {
@@ -39,12 +39,21 @@ export const metadata: Metadata = {
     description,
     url: '/',
     siteName: 'Acuity.Institute',
-    type: 'website'
+    type: 'website',
+    images: [
+      {
+        url: 'https://acuity.institute/og-agent.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Acuity.Search — Open enquiry. Wider sources. Traceable answers.'
+      }
+    ]
   },
   twitter: {
     title,
     description,
-    card: 'summary_large_image'
+    card: 'summary_large_image',
+    images: ['https://acuity.institute/og-agent.jpg']
   },
   icons: {
     icon: [

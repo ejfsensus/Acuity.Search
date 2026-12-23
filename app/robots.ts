@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const SITE_URL = 'https://acuity.institute'
+const SITE_URL = 'https://search.acuity.institute'
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/auth/', '/relay/', '/share/']
+        disallow: ['/api/', '/auth/', '/login', '/relay/', '/share/']
       }
     ],
     sitemap: `${SITE_URL}/sitemap.xml`

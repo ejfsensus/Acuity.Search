@@ -1,8 +1,14 @@
+import type { Metadata } from 'next'
 import { LoginForm } from '@/components/login-form'
 
 // Capabilities and provider selection depend on runtime env (AUTH_PROVIDER);
 // a prerendered login page would bake in build-time values in prebuilt images.
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'Sign in · Acuity.Search',
+  robots: { index: false, follow: false }
+}
 
 export default async function Page(props: {
   searchParams: Promise<{ next?: string; confirmed?: string }>
